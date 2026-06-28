@@ -50,7 +50,7 @@
 | 🚀 Project | 📝 Description | 🔗 Live |
 |-----------|---------------|---------|
 | 🍛 **Zaika Lucknow** | Restaurant website — Tailwind CSS v4, Responsive | [View Live](https://naushad-alam-dev.github.io/zaika-lucknow) |
-| 🏥 **MediCare Clinic** | Clinic website — HTML, CSS, JS | Coming Soon |
+| 🏥 **MediCare Plus** | Clinic website — Tailwind CSS v4, Dark Theme | [View Live](https://naushad-alam-dev.github.io/medicare-clinic) |
 | 💼 **My Portfolio** | Personal portfolio — All projects showcase | Coming Soon |
 
 ---
